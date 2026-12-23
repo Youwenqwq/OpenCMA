@@ -1,0 +1,19 @@
+# Build artifacts & vendor archives
+*.exe
+*.rar
+*.zip
+*.7z
+cma_dump.txt
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
